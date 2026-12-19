@@ -20,6 +20,11 @@ Each repository here is the project page for one site: a single static page, ser
 - [ancientpathsguide](https://github.com/chinamaxxingguide/ancientpathsguide) → https://chinamaxxingguide.github.io/ancientpathsguide/
 - [pianyubook](https://github.com/chinamaxxingguide/pianyubook) → https://chinamaxxingguide.github.io/pianyubook/
 
+## Open data
+
+Not a project page — the data itself, published so the tests can be checked and reused.
+
+- [world-myth-axes](https://github.com/chinamaxxingguide/world-myth-axes) — six-axis placement for all 200 myth types, the weights, a reference scorer (score.mjs) and a checker (erify.mjs) that re-derives the published results. JSON; code MIT, data CC BY 4.0.
 ## How the work is done
 
 Every claim about a place is tied to a place you can stand in, and every claim about a person or a tradition is traced to a named source. Where the record is thin, the page says so instead of filling the gap. Prices and opening hours are given as dated ranges, because they move.

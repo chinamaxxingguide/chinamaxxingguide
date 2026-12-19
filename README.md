@@ -22,9 +22,14 @@ Each repository here is the project page for one site: a single static page, ser
 
 ## Open data
 
-Not a project page — the data itself, published so the tests can be checked and reused.
+Not project pages — the data itself, published so the tests and the routes can be checked, cited and reused. Each has a frozen `v1.0.0` release to cite and a checker that re-derives the published numbers.
 
-- [world-myth-axes](https://github.com/chinamaxxingguide/world-myth-axes) — six-axis placement for all 200 myth types, the weights, a reference scorer (`score.mjs`) and a checker (`verify.mjs`) that re-derives the published results. JSON; code MIT, data CC BY 4.0.
+- [world-myth-axes](https://github.com/chinamaxxingguide/world-myth-axes) — six-axis placement for all 200 myth types, the weights, a reference scorer (`score.mjs`) and a checker (`verify.mjs`). 
+- [chinese-zodiac-calendar](https://github.com/chinamaxxingguide/chinese-zodiac-calendar) — Lunar New Year dates 1930–2031, sexagenary year names, animal and element, as JSON and CSV, with the script that recomputes them.
+- [ancient-thinkers-axes](https://github.com/chinamaxxingguide/ancient-thinkers-axes) — 32 ancient thinkers scored on the same six axes (24 are the ones the public test draws on), with archetypes, behavioural signals and sourced quotations, plus a reference matcher.
+- [ancient-paths-stages](https://github.com/chinamaxxingguide/ancient-paths-stages) — 11 historical routes, 100 stages: distance, ascent, grade, overnight stop and season, in two schemas kept deliberately apart.
+
+Code MIT, data CC BY 4.0.
 
 ## How the work is done
 
